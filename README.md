@@ -52,7 +52,7 @@ Displays inlet flow, outlet flow, difference, and status (Normal or Theft). It r
 
 ## 💡 Future Improvements
 - Mobile app integration  
-- Authentication system  
+- Authentication system.
 
 ---
 
